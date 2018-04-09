@@ -1,7 +1,7 @@
 This bundle contains the source files to create a potential flight distance map
 using RASP's task tracking capability.
 
-Perquisites
+Pre-requisites
 -----------
 1. NCL 6.4.0 - 6.4.0 needs is for the spatial plotting command
 2. Working perl environment for the perl script and CGI
